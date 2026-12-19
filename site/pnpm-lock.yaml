@@ -387,8 +387,8 @@ importers:
         specifier: 2.6.0
         version: 2.6.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)
       tzdata:
-        specifier: 1.0.53
-        version: 1.0.53
+        specifier: 1.0.54
+        version: 1.0.54
       ua-parser-js:
         specifier: 1.0.41
         version: 1.0.41
@@ -6823,8 +6823,8 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  tzdata@1.0.53:
-    resolution: {integrity: sha512-D7u/56HC2+NyxlkbgMy4+mtHVP0VkPxAKCPVoszNPFplBnIX9g67p+mpxqEgzBkKd/EvDAZjUXlwoi4hjYgpzg==, tarball: https://registry.npmjs.org/tzdata/-/tzdata-1.0.53.tgz}
+  tzdata@1.0.54:
+    resolution: {integrity: sha512-bRBC7nzI5YTVH8yJBherqXrsGOLiLsnbb5wITUEUq6wnhDKiK2+BfNKI/z9YkHnO8Ms3+CZfLOOAp/u/7pGxQA==, tarball: https://registry.npmjs.org/tzdata/-/tzdata-1.0.54.tgz}
 
   ua-parser-js@1.0.41:
     resolution: {integrity: sha512-LbBDqdIC5s8iROCUjMbW1f5dJQTEFB1+KO9ogbvlb3nm9n4YHa5p4KTvFPWvh2Hs8gZMBuiB1/8+pdfe/tDPug==, tarball: https://registry.npmjs.org/ua-parser-js/-/ua-parser-js-1.0.41.tgz}
@@ -13709,7 +13709,7 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
-  tzdata@1.0.53: {}
+  tzdata@1.0.54: {}
 
   ua-parser-js@1.0.41: {}
 
